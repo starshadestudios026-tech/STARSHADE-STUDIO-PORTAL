@@ -1,0 +1,555 @@
+
+/* =================================
+   NIHUL OS - PUBLIC PORTAL
+   STARSHADE STUDIOS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #1a73e8;
+    --background: #101827;
+    --glass: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.12);
+    --text: #ffffff;
+    --muted: #a6b2c4;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #101827,
+        #1f2a38,
+        #2c3e50
+    );
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* =================================
+   PUBLIC NAVIGATION
+================================= */
+
+.public-header {
+    width: 100%;
+    padding: 15px 6%;
+    background: #0b1428;
+    border-bottom: 1px solid var(--border);
+}
+
+.public-nav {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #1685ff, #0750a8);
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-brand strong,
+.nav-brand small {
+    display: block;
+}
+
+.nav-brand small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav-links a {
+    color: #aab9d0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #36a5ff;
+}
+
+.nav-links .nav-login {
+    padding: 11px 22px;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.portal-hero {
+    padding: 65px 20px 45px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(22, 133, 255, 0.18),
+            transparent 65%
+        );
+}
+
+.hero-label {
+    color: #69a7ff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.portal-hero h1 {
+    margin: 20px 0;
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.2;
+}
+
+.portal-hero h1 span {
+    display: block;
+    color: #36a5ff;
+}
+
+.portal-hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #0d5ec7;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   LOGIN INTERFACE
+================================= */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 25px 65px;
+    scroll-margin-top: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.brand h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.brand h1 span {
+    color: var(--primary);
+}
+
+.brand p {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 25px;
+    margin-bottom: 9px;
+}
+
+.welcome p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #8290a3;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0 25px;
+    font-size: 12px;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--muted);
+}
+
+.login-options a {
+    color: #69a7ff;
+    text-decoration: none;
+}
+
+.login-options a:hover {
+    text-decoration: underline;
+}
+
+#loginButton {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginButton:hover {
+    background: #0d5ec7;
+    transform: translateY(-2px);
+}
+
+#loginButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* =================================
+   PUBLIC FOOTER
+================================= */
+
+.public-footer {
+    margin-top: 0;
+    padding: 35px 6%;
+    text-align: center;
+    background: #0b1428;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.footer-brand strong {
+    color: white;
+    letter-spacing: 1px;
+}
+
+.footer-brand p {
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 22px 0;
+}
+
+.footer-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #36a5ff;
+}
+
+.public-footer .copyright {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 700px) {
+
+    .public-nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .portal-hero {
+        padding: 45px 18px 35px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .brand h1 {
+        font-size: 27px;
+    }
+
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    .login-options {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =================================
+   NIHUL OS - PUBLIC NAVIGATION
+================================= */
+
+.public-header {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: rgba(10, 20, 38, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 100;
+}
+
+.nav-brand a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-brand span {
+    color: #1a73e8;
+}
+
+.public-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.public-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #c4cede;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.public-nav a:hover,
+.public-nav a.active {
+    color: #ffffff;
+    background: rgba(26, 115, 232, 0.18);
+}
+
+.public-nav a.active {
+    box-shadow: inset 0 -2px 0 #1a73e8;
+}
+
+.public-nav a.nav-login {
+    background: #1a73e8;
+    color: #ffffff;
+    padding: 11px 22px;
+}
+
+.public-nav a.nav-login:hover {
+    background: #0d5ec7;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   NIHUL OS - PUBLIC FOOTER
+================================= */
+
+.public-footer {
+    padding: 35px 6%;
+    text-align: center;
+    background: #0b1424;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand h3 {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.footer-brand p,
+.copyright {
+    color: #8290a3;
+    font-size: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #a6b2c4;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #69a7ff;
+}
+
+/* =================================
+   RESPONSIVE NAVIGATION
+================================= */
+
+@media (max-width: 700px) {
+    .public-header {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        padding: 18px 15px;
+    }
+
+    .public-nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .public-nav a {
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .public-nav {
+        gap: 3px;
+    }
+
+    .public-nav a {
+        padding: 8px;
+        font-size: 11px;
+    }
+}

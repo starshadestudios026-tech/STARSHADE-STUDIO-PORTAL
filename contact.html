@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | STARSHADE STUDIOS</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <style>
+        .contact-hero {
+            padding: 75px 8% 45px;
+            text-align: center;
+        }
+
+        .contact-hero span {
+            color: #69a7ff;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .contact-hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin: 18px 0;
+        }
+
+        .contact-hero h1 strong {
+            color: #4b9cff;
+        }
+
+        .contact-hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #a6b2c4;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .contact-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto 90px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 25px;
+        }
+
+        .contact-info,
+        .contact-form-card {
+            padding: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.045);
+        }
+
+        .contact-info h2,
+        .contact-form-card h2 {
+            font-size: 23px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .contact-info>p,
+        .contact-form-card>p {
+            color: #a6b2c4;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            margin-top: 30px;
+        }
+
+        .contact-icon {
+            width: 43px;
+            height: 43px;
+            min-width: 43px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: linear-gradient(145deg, #1b4c83, #10213b);
+            color: #75bdff;
+            font-size: 19px;
+        }
+
+        .contact-item h3 {
+            margin: 2px 0 7px;
+            font-size: 14px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            margin: 0;
+            color: #a6b2c4;
+            font-size: 13px;
+            line-height: 1.7;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            color: #69a7ff;
+        }
+
+        .contact-form {
+            margin-top: 25px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 13px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 9px;
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+            outline: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #1a73e8;
+        }
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 9px;
+            background: #1a73e8;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .contact-form button:hover {
+            background: #0d5ec7;
+        }
+
+        .form-note {
+            color: #8290a3;
+            font-size: 11px;
+            line-height: 1.6;
+            margin-top: 14px;
+        }
+
+        @media (max-width: 750px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info,
+            .contact-form-card {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="public-header">
+        <div class="nav-brand">
+            <a href="index.html">NIHUL <span>OS</span></a>
+        </div>
+
+        <nav class="public-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="recruitment.html">Recruitment</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="index.html#loginForm" class="nav-login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact-hero">
+            <span>Get In Touch</span>
+
+            <h1>Let's Start a <strong>Conversation.</strong></h1>
+
+            <p>
+                Have a project, question, partnership idea or need
+                technical assistance? We would be glad to hear from you.
+                Reach out to STARSHADE STUDIOS.
+            </p>
+        </section>
+
+        <section class="contact-container">
+
+            <div class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <p>
+                    Connect with our team through the available
+                    communication channels.
+                </p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✉</div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>starshadestudios026@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">☎</div>
+                    <div>
+                        <h3>Phone / WhatsApp</h3>
+                        <p>+233202290509 | +233548504240 | +233207271270</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">⌖</div>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Online operations</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">◷</div>
+                    <div>
+                        <h3>Availability</h3>
+                        <p>Contact us to arrange a consultation.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="contact-form-card">
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Complete the form below and tell us how
+                    we can assist you.
+                </p>
+
+                <form class="contact-form" id="contactForm">
+
+                    <label for="contactName">Full Name</label>
+                    <input type="text" id="contactName" placeholder="Your full name" required>
+
+                    <label for="contactEmail">Email Address</label>
+                    <input type="email" id="contactEmail" placeholder="Your email address" required>
+
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" placeholder="What is your message about?" required>
+
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" placeholder="Write your message here..." required></textarea>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                    <p class="form-note">
+                        By sending this message, you agree to our <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms.html">Terms & Conditions</a>.
+                    </p>
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="public-footer">
+
+        <div class="footer-brand">
+            <h3>STARSHADE STUDIOS</h3>
+            <p>Innovating. Managing. Growing.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="recruitment.html">Recruitment</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms & Conditions</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 STARSHADE STUDIOS. All rights reserved.
+        </p>
+
+    </footer>
+    <script type="module" src="js/public/contact.js"></script>
+</body>
+
+</html>

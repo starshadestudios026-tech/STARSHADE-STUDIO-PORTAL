@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>User Portal | Nihul OS</title>
+    <link rel="stylesheet" href="../css/user.css">
+</head>
+
+<body>
+
+    <div class="user-layout">
+
+        <aside class="sidebar">
+            <h2>NIHUL <span>OS</span></h2>
+            <p>EMPLOYEE PORTAL</p>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">My Tasks</a>
+                <a href="#">My Projects</a>
+                <a href="#">Attendance</a>
+                <a href="#">Performance</a>
+                <a href="#">Messages</a>
+                <a href="#">My Profile</a>
+            </nav>
+
+            <button id="logoutButton">Sign Out</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>My Dashboard</h1>
+                    <p>Welcome to your Nihul OS workspace.</p>
+                </div>
+
+                <div class="user-profile">Employee</div>
+            </header>
+
+            <section class="dashboard-overview">
+
+                <div class="stat-card">
+                    <h3>Assigned Tasks</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Projects</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Attendance</h3>
+                    <p>0%</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Unread Messages</h3>
+                    <p>0</p>
+                </div>
+
+            </section>
+
+            <section class="dashboard-section">
+                <h2>My Workspace</h2>
+                <p>Your assigned activities and company updates will appear here.</p>
+            </section>
+
+        </main>
+
+    </div>
+    <script type="module" src="../js/auth/dashboard-guard.js"></script>
+</body>
+
+</html>

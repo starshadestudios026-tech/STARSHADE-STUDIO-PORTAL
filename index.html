@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+
+    <title>STARSHADE STUDIOS | Nihul OS</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <!-- PUBLIC NAVIGATION -->
+    <header class="public-header">
+        <nav class="public-nav">
+
+            <a href="index.html" class="nav-brand">
+                <span class="brand-mark">N</span>
+                <span>
+                    <strong>NIHUL OS</strong>
+                    <small>STARSHADE STUDIOS</small>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="recruitment.html">Recruitment</a>
+                <a href="contact.html">Contact</a>
+                <a href="#login" class="nav-login">Login</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="portal-hero">
+
+        <span class="hero-label">STARSHADE STUDIOS MANAGEMENT PLATFORM</span>
+
+        <h1>
+            One Platform.
+            <span>Complete Management.</span>
+        </h1>
+
+        <p>
+            Welcome to Nihul OS — an integrated digital environment
+            designed to simplify operations, connect teams and
+            empower business growth.
+        </p>
+
+        <a href="#login" class="hero-button">
+            Access Your Workspace
+        </a>
+
+    </section>
+
+
+    <!-- LOGIN SECTION -->
+    <main class="login-container" id="login">
+
+        <section class="login-card">
+
+            <div class="brand">
+                <h1>NIHUL<span> OS</span></h1>
+                <p>STARSHADE STUDIOS</p>
+            </div>
+
+            <div class="welcome">
+                <h2>Welcome Back</h2>
+                <p>Sign in to access your workspace.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="login-options">
+                    <label>
+                        <input type="checkbox" id="rememberMe">
+                        Remember me
+                    </label>
+
+                    <a href="#" id="forgotPassword">
+                        Forgot password?
+                    </a>
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Sign In
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- PUBLIC FOOTER -->
+    <footer class="public-footer">
+
+        <div class="footer-brand">
+            <strong>STARSHADE STUDIOS</strong>
+            <p>Innovating. Managing. Growing.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="recruitment.html">Recruitment</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms & Conditions</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 STARSHADE STUDIOS. All rights reserved.
+            <br>
+            Powered by Nihul OS.
+        </p>
+
+    </footer>
+
+
+    <!-- FIREBASE AUTHENTICATION -->
+    <script type="module" src="js/auth/js/modules/login.js"></script>
+
+</body>
+
+</html>

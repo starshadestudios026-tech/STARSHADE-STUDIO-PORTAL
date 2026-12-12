@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | STARSHADE STUDIOS</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .recruitment-hero {
+            padding: 90px 8% 65px;
+            text-align: center;
+        }
+
+        .section-tag {
+            color: #69a7ff;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .recruitment-hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin: 20px 0;
+        }
+
+        .recruitment-hero h1 span {
+            color: #4b9cff;
+        }
+
+        .recruitment-hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #a6b2c4;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .recruitment-content {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto 90px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .section-heading p {
+            color: #a6b2c4;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .opportunity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,
+                    minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .opportunity-card {
+            padding: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.045);
+            transition: 0.3s;
+        }
+
+        .opportunity-card:hover {
+            transform: translateY(-5px);
+            border-color: #287fe8;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .opportunity-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            background: linear-gradient(145deg, #1b4c83, #10213b);
+            color: #75bdff;
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .opportunity-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .opportunity-card p {
+            color: #a6b2c4;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .interest-section {
+            margin-top: 85px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.045);
+        }
+
+        .interest-section h2 {
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .interest-section>p {
+            text-align: center;
+            color: #a6b2c4;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .application-form {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .application-form label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 13px;
+        }
+
+        .application-form input,
+        .application-form select,
+        .application-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 9px;
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+            outline: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .application-form select option {
+            background: #101827;
+            color: white;
+        }
+
+        .application-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .application-form input:focus,
+        .application-form select:focus,
+        .application-form textarea:focus {
+            border-color: #1a73e8;
+        }
+
+        .application-form button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 9px;
+            background: #1a73e8;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .application-form button:hover {
+            background: #0d5ec7;
+        }
+
+        .form-note {
+            font-size: 12px;
+            color: #8290a3;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .recruitment-hero {
+                padding: 65px 6% 45px;
+            }
+
+            .interest-section {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="public-header">
+        <div class="nav-brand">
+            <a href="index.html">NIHUL <span>OS</span></a>
+        </div>
+
+        <nav class="public-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="recruitment.html" class="active">Recruitment</a>
+            <a href="contact.html">Contact</a>
+            <a href="index.html#loginForm" class="nav-login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="recruitment-hero">
+            <span class="section-tag">Careers at StarShade Studios</span>
+
+            <h1>
+                Build the <span>Future</span> With Us.
+            </h1>
+
+            <p>
+                We believe in innovation, creativity and continuous growth.
+                We welcome talented and passionate individuals interested
+                in contributing to technology, design, engineering and
+                digital education.
+            </p>
+        </section>
+
+        <section class="recruitment-content">
+
+            <div class="section-heading">
+                <h2>Areas of Opportunity</h2>
+                <p>
+                    These are areas where we welcome expressions of interest.
+                    They are not confirmed job vacancies.
+                </p>
+            </div>
+
+            <div class="opportunity-grid">
+
+                <div class="opportunity-card">
+                    <div class="opportunity-icon">⌨</div>
+                    <h3>Software Development</h3>
+                    <p>
+                        Web development, mobile applications,
+                        programming and software solutions.
+                    </p>
+                </div>
+
+                <div class="opportunity-card">
+                    <div class="opportunity-icon">✦</div>
+                    <h3>Graphic Design</h3>
+                    <p>
+                        Branding, visual communication,
+                        digital graphics and creative design.
+                    </p>
+                </div>
+
+                <div class="opportunity-card">
+                    <div class="opportunity-icon">⚙</div>
+                    <h3>Embedded Systems</h3>
+                    <p>
+                        Electronics, microcontrollers, automation,
+                        robotics and intelligent systems.
+                    </p>
+                </div>
+
+                <div class="opportunity-card">
+                    <div class="opportunity-icon">▤</div>
+                    <h3>Digital Education</h3>
+                    <p>
+                        Tutoring, educational content,
+                        technical instruction and learning support.
+                    </p>
+                </div>
+
+            </div>
+
+            <section class="interest-section" id="application">
+
+                <h2>Join Our Talent Network</h2>
+
+                <p>
+                    Interested in working with STARSHADE STUDIOS?
+                    Tell us about yourself and the area you would
+                    like to contribute to.
+                </p>
+
+                <form class="application-form" id="applicationForm">
+
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+                    <label for="emailAddress">Email Address</label>
+                    <input type="email" id="emailAddress" placeholder="Enter your email" required>
+
+                    <label for="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phoneNumber" placeholder="Enter your phone number">
+
+                    <label for="interestArea">Area of Interest</label>
+                    <select id="interestArea" required>
+                        <option value="">Select an area</option>
+                        <option>Software Development</option>
+                        <option>Graphic Design</option>
+                        <option>Embedded Systems</option>
+                        <option>Digital Education</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label for="experience">Tell Us About Yourself</label>
+                    <textarea id="experience" placeholder="Describe your skills, interests and experience..."
+                        required></textarea>
+
+                    <button type="submit">
+                        Submit Expression of Interest
+                    </button>
+
+                    <p class="form-note">
+                        This form is a design preview. Application
+                        submission and secure storage will be connected
+                        to Firebase in a later development step.
+                    </p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="public-footer">
+        <div class="footer-brand">
+            <h3>STARSHADE STUDIOS</h3>
+            <p>Innovating. Managing. Growing.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="recruitment.html">Recruitment</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms & Conditions</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 STARSHADE STUDIOS. All rights reserved.
+        </p>
+    </footer>
+    <script type="module" src="js/public/recruitment.js"></script>
+
+</body>
+
+</html>

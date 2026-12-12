@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f20">
+
+    <title>Nihul OS | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-logo">N</div>
+
+                <div class="brand-text">
+                    <h2>NIHUL <span>OS</span></h2>
+                    <small>STARSHADE STUDIOS</small>
+                </div>
+            </div>
+
+            <div class="sidebar-label">MAIN MENU</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="nav-link active">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                        </svg>
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="10" cy="7" r="4" />
+                            <path d="M20 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </span>
+                    <span>Employees</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="17" rx="2" />
+                            <path d="M16 2v4M8 2v4M3 10h18" />
+                            <path d="m9 15 2 2 4-4" />
+                        </svg>
+                    </span>
+                    <span>Attendance</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="10" cy="7" r="4" />
+                            <path d="M20 8v6M17 11h6" />
+                        </svg>
+                    </span>
+                    <span>Clients</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M12 7v14" />
+                            <path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13" />
+                            <path d="M3 18a2 2 0 0 0 2 2h3a4 4 0 0 1 4 1 4 4 0 0 1 4-1h3a2 2 0 0 0 2-2" />
+                        </svg>
+                    </span>
+                    <span>Tutoring Platform</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <path d="M3 11h18" />
+                            <path d="M10 15h4" />
+                        </svg>
+                    </span>
+                    <span>Projects</span>
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="3" />
+                            <path d="m8 12 2.5 2.5L16 9" />
+                        </svg>
+                    </span>
+                    <span>Tasks</span>            
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                                                     8.5 8.5 0 0 1-7.6 4.7
+                                                     8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7
+                                                     a8.4 8.4 0 0 1-.9-3.8
+                                                     8.5 8.5 0 0 1 4.7-7.6
+                                                     8.4 8.4 0 0 1 3.8-.9h.5
+                                                     a8.5 8.5 0 0 1 8 8v.5z" />
+                            <path d="M8 12h.01M12 12h.01M16 12h.01" />
+                        </svg>
+                    </span>
+                    <span>Chat</span>            
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <path d="M3 10h18" />
+                            <path d="M7 15h3" />
+                            <path d="M16 15h1" />
+                        </svg>
+                    </span>
+                    <span>Finance</span>            
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <path d="M3 11h18" />
+                            <rect x="9" y="13" width="6" height="5" rx="1" />
+                            <path d="M10.5 13v-1a1.5 1.5 0 0 1 3 0v1" />
+                        </svg>
+                    </span>
+                    <span>Vault</span>            
+                </a>
+
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M3 3v18h18" />
+                            <rect x="7" y="12" width="3" height="6" rx="1" />
+                            <rect x="13" y="8" width="3" height="10" rx="1" />
+                            <rect x="19" y="4" width="2" height="14" rx="1" />
+                        </svg>
+                    </span>
+                    <span>Reports</span>            
+                </a>
+            </nav>
+
+            <div class="sidebar-label">SYSTEM</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.03a1.7 1.7 0 0 0-1.8.3l-.07.06h-3.4l-.03-.08a1.7 1.7 0 0 0-1.3-1.2l-.08-.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.9 14l-.03-.08v-3.4l.08-.03a1.7 1.7 0 0 0 1.2-1.3l.02-.08 2.94-1.7.06.06a1.7 1.7 0 0 0 1.88.34l.08-.03h3.4l.03.08a1.7 1.7 0 0 0 1.2 1.2l.08.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 21.4 14l-.08.03v.97z"
+                                transform="translate(-4 -2)" />
+                        </svg>
+                    </span>
+                    <span>Settings</span>            
+                </a>
+
+                
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="3" />
+                            <path d="M8 8h8M8 12h8M8 16h5" />
+                            <circle cx="18" cy="16" r="2" />
+                        </svg>
+                    </span>
+                    <span>System Logs</span>            </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="company-card picture-card">
+                    <img src="../assets/images/logo.jpg" alt="Administrator picture">
+                </div>
+
+                <button id="logoutButton" class="logout-button">
+                    <span>↪</span> Sign Out
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="topbar-heading">
+                    <h1>Dashboard</h1>
+                    <p>command centre.</p>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input type="search" placeholder="Search employees, projects..." aria-label="Search">
+                    </div>
+
+                    <button class="notification-button" aria-label="Notifications">
+                        ♧
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="admin-profile">
+                        <div class="profile-avatar">A</div>
+
+                        <div>
+                            <strong>Administrator</strong>
+                            <small>System Admin</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div class="welcome-content">
+
+                    <span class="welcome-tag">STARSHADE STUDIOS MANAGEMENT SYSTEM</span>
+
+                    <h2>
+                        Welcome to <span>Nihul OS</span>
+                    </h2>
+
+                    <p>
+                        Manage your organization, coordinate your teams,
+                        monitor projects and keep everything running smoothly.
+                    </p>
+
+                    <div class="welcome-footer">
+                        <span class="welcome-logo">N</span>
+
+                        <div>
+                            <strong>NIHUL OS</strong>
+                            <small>Smart Management. Greater Productivity.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="welcome-visual">
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+                    <div class="visual-core">N</div>
+                    <div class="visual-caption">MANAGE • ORGANISE • GROW</div>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="dashboard-overview">
+
+                <div class="stat-card employees-card">
+                    <div class="stat-top">
+                        <span class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="10" cy="7" r="4" />
+                                <path d="M20 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </span>
+                        <span class="stat-category">WORKFORCE</span>
+                    </div>
+
+                    <h3>Total Employees</h3>
+                    <p class="stat-value">0</p>
+                    <small>Registered employees</small>
+                </div>
+
+
+                <div class="stat-card projects-card">
+                    <div class="stat-top">
+                        <span class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <path d="M3 11h18" />
+                            </svg>                 
+                        </span>
+                        <span class="stat-category">OPERATIONS</span>
+                    </div>
+
+                    <h3>Active Projects</h3>
+                    <p class="stat-value">0</p>
+                    <small>Currently running</small>
+                </div>
+
+
+                <div class="stat-card tasks-card">
+                    <div class="stat-top">
+                        <span class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="3" />
+                                <path d="m8 12 2.5 2.5L16 9" />
+                                <path d="M8 7h8" />
+                                <path d="M8 17h3" />
+                            </svg>                 
+                        </span>
+                        <span class="stat-category">PRODUCTIVITY</span>
+                    </div>
+
+                    <h3>Pending Tasks</h3>
+                    <p class="stat-value">0</p>
+                    <small>Awaiting completion</small>
+                </div>
+
+
+                <div class="stat-card clients-card">
+                    <div class="stat-top">
+                        <span class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="10" cy="7" r="4" />
+                                <path d="M20 8v6M17 11h6" />
+                            </svg>
+                        </span>
+                        <span class="stat-category">CUSTOMERS</span>
+                    </div>
+
+                    <h3>Total Clients</h3>
+                    <p class="stat-value">0</p>
+                    <small>Registered clients</small>
+                </div>
+
+            </section>
+
+
+            <!-- ANALYTICS AREA -->
+            <section class="dashboard-grid">
+
+                <div class="dashboard-panel overview-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Organization Overview</h2>
+                            <p>Your company activity at a glance</p>
+                        </div>
+
+                        <span class="panel-badge">OVERVIEW</span>
+                    </div>
+
+                    <div class="overview-placeholder">
+
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M3 3v18h18" />
+                                <path d="m7 14 4-4 3 3 6-7" />
+                                <path d="M16 6h4v4" />
+                            </svg>
+                        </div>
+
+                        <h3>Business Analytics</h3>
+
+                        <p>
+                            Employee statistics, project progress and
+                            company performance will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-panel activity-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recent Activity</h2>
+                            <p>Latest system updates</p>
+                        </div>
+
+                        <span class="live-indicator">● LIVE</span>
+                    </div>
+
+                    <div class="activity-empty">
+
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                                <path d="M3 4v4h4" />
+                            </svg>
+                        </div>
+
+                        <p>No recent activities yet.</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LOWER DASHBOARD -->
+            <section class="dashboard-grid lower-grid">
+
+                <div class="dashboard-panel quick-actions-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>Frequently used management tools</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#" class="quick-action">
+                            <span class="action-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M3 21v-2a6 6 0 0 1 12 0v2" />
+                                    <path d="M19 8v6M16 11h6" />
+                                </svg>                     
+                            </span>
+                            <strong>Add Employee</strong>
+                        </a>
+
+                        <a href="#" class="quick-action">
+                            <span class="action-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                    <path d="M3 11h18" />
+                                    <path d="M12 14v4M10 16h4" />
+                                </svg>
+                            </span>
+                            <strong>Create Project</strong>
+                        </a>
+
+                        <a href="#" class="quick-action">
+                            <span class="action-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                                    <path d="m8 12 2.5 2.5L16 9" />
+                                    <path d="M8 7h8" />
+                                    <path d="M8 17h8" />
+                                </svg>
+                            </span>
+                            <strong>Assign Task</strong>
+                        </a>
+
+                        <a href="#" class="quick-action">
+                            <span class="action-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                    <path d="M14 2v6h6" />
+                                    <path d="M8 17v-3M12 17v-6M16 17v-5" />
+                                </svg>
+                            </span>
+                            <strong>Generate Report</strong>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-panel system-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>System Status</h2>
+                            <p>Nihul OS environment</p>
+                        </div>
+                    </div>
+
+                    <div class="system-status">
+
+                        <span class="status-indicator"></span>
+
+                        <div>
+                            <strong>Management Portal</strong>
+                            <p>System interface loaded</p>
+                        </div>
+
+                    </div>
+
+                    <div class="system-footer">
+                        <span>STARSHADE STUDIOS</span>
+                        <span>NIHUL OS</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                <p>© 2026 StarShade Studios. All rights reserved.</p>
+                <p>Powered by <strong>STARSHADE-Nihul OS</strong></p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- KEEP FIREBASE AUTHENTICATION -->
+    <script type="module" src="../js/auth/dashboard-guard.js"></script>
+
+</body>
+
+</html>

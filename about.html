@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101827">
+
+    <title>About Us | STARSHADE STUDIOS</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <style>
+        .about-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .about-hero {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin: 15px 0;
+        }
+
+        .about-hero h1 span {
+            color: #36a5ff;
+        }
+
+        .about-hero p {
+            max-width: 720px;
+            margin: auto;
+            color: #a6b2c4;
+            line-height: 1.9;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .about-card {
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+        }
+
+        .about-card h2 {
+            color: #36a5ff;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .about-card p {
+            color: #a6b2c4;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .services-section {
+            margin-top: 55px;
+        }
+
+        .services-section h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .service-item {
+            padding: 22px;
+            border-radius: 13px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .service-item h3 {
+            color: #36a5ff;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .service-item p {
+            color: #a6b2c4;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .nihul-section {
+            margin-top: 55px;
+            padding: 35px;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #142d50, #0b1428);
+            border: 1px solid rgba(54, 165, 255, 0.2);
+            text-align: center;
+        }
+
+        .nihul-section h2 {
+            color: #36a5ff;
+            margin-bottom: 15px;
+        }
+
+        .nihul-section p {
+            color: #c0ccdc;
+            line-height: 1.9;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        @media (max-width: 700px) {
+
+            .about-grid,
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-container {
+                padding: 40px 18px;
+            }
+
+            .nihul-section {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="public-header">
+        <nav class="public-nav">
+
+            <a href="index.html" class="nav-brand">
+                <span class="brand-mark">N</span>
+                <span>
+                    <strong>NIHUL OS</strong>
+                    <small>STARSHADE STUDIOS</small>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="recruitment.html">Recruitment</a>
+                <a href="contact.html">Contact</a>
+                <a href="index.html#login" class="nav-login">Login</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main class="about-container">
+
+        <section class="about-hero">
+
+            <span class="hero-label">GET TO KNOW US</span>
+
+            <h1>
+                About <span>STARSHADE STUDIOS</span>
+            </h1>
+
+            <p>
+                A technology-driven creative organisation focused on
+                developing digital solutions, building innovative
+                systems and empowering people through technology.
+            </p>
+
+        </section>
+
+
+        <section class="about-grid">
+
+            <div class="about-card">
+                <h2>Who We Are</h2>
+
+                <p>
+                    STARSHADE STUDIOS is a technology and digital
+                    solutions organisation working across software
+                    development, graphic design, embedded systems
+                    and digital education.
+                </p>
+            </div>
+
+
+            <div class="about-card">
+                <h2>Our Mission</h2>
+
+                <p>
+                    To create practical, reliable and innovative
+                    technology solutions that simplify processes,
+                    solve problems and create opportunities for
+                    individuals and organisations.
+                </p>
+            </div>
+
+
+            <div class="about-card">
+                <h2>Our Vision</h2>
+
+                <p>
+                    To become a recognised technology-driven
+                    organisation known for innovation, creativity,
+                    quality solutions and meaningful impact.
+                </p>
+            </div>
+
+
+            <div class="about-card">
+                <h2>Our Values</h2>
+
+                <p>
+                    Innovation, integrity, continuous learning,
+                    collaboration, accountability and excellence
+                    guide the work we do.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="services-section">
+
+            <h2>What We Do</h2>
+
+            <div class="service-grid">
+
+                <div class="service-item">
+                    <h3>Software Development</h3>
+                    <p>
+                        Websites, web applications, business systems,OS building
+                        and digital platforms.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Graphic Design</h3>
+                    <p>
+                        Visual identity, branding, promotional
+                        materials and creative designs.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Embedded Systems</h3>
+                    <p>
+                        Electronics, microcontrollers, automation
+                        and smart technology solutions.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Digital Education</h3>
+                    <p>
+                        Technology tutoring, computing skills
+                        and practical technical learning.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Business Solutions</h3>
+                    <p>
+                        Digital tools and systems that support
+                        organisation and operational efficiency.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Innovation & Research</h3>
+                    <p>
+                        Exploring emerging technologies and
+                        developing solutions to real-world problems.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="nihul-section">
+
+            <h2>Introducing Nihul OS</h2>
+
+            <p>
+                Nihul OS is the integrated company management
+                platform developed for STARSHADE STUDIOS.
+                It is designed to bring employees, clients,
+                projects, finances, communication, learning
+                and business operations into one organised
+                digital environment.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="public-footer">
+
+        <div class="footer-brand">
+            <strong>STARSHADE STUDIOS</strong>
+            <p>Innovating. Managing. Growing.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="recruitment.html">Recruitment</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms & Conditions</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 STARSHADE STUDIOS. All rights reserved.
+            <br>
+            Powered by STARSHADE-Nihul OS.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
